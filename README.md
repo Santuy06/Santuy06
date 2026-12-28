@@ -20,18 +20,22 @@
 <br />
 
 <p align="center">
-  <img src="./assets/stack-bento.svg" alt="01 // Focus and Capabilities — AI & Workflow, Build & Tooling, Exploring & Cloud" width="100%" />
+  <a href="https://www.credly.com/users/daud-achmad"><img src="./assets/stack-bento.svg" alt="01 // Focus and Capabilities — AI & Workflow, Build & Tooling, Exploring & Cloud (36 Verified Credly Badges)" width="100%" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="./assets/section-projects.svg" alt="02 // Selected Work — 2 High-Value Public Projects" width="100%" />
+  <img src="./assets/section-projects.svg" alt="02 // Selected Work — 3 Verified Public & Live Projects" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Santuy06/cardiosense-gemma3n"><img src="./assets/project-cardiosense.svg" alt="cardiosense-gemma3n — Offline-capable cardiovascular monitor prototype built with Streamlit, Scikit-learn, and Gemma 3n (Ollama)" width="49%" /></a>
   <a href="https://webporto-daud.vercel.app"><img src="./assets/project-webporto.svg" alt="webporto — Personal portfolio with a monochrome Firewatch-inspired SVG parallax aesthetic (Live)" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Santuy06/urban_scope-AI"><img src="./assets/project-urbanscope.svg" alt="urban_scope-AI — AI-assisted urban analysis prototype for mapping public facility needs, sentiment, and regional priorities" width="49%" /></a>
 </p>
 
 <br />

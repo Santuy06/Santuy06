@@ -211,14 +211,14 @@
       <rect x="126" y="0" width="146" height="30" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
       <text x="199" y="19.5" text-anchor="middle" fill="#dde3ea">NVIDIA Developer</text>
 
-      <rect x="0" y="40" width="214" height="30" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
-      <text x="107" y="59.5" text-anchor="middle" fill="#dde3ea">Google Cloud Skills Boost</text>
+      <rect x="0" y="40" width="224" height="30" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
+      <text x="112" y="59.5" text-anchor="middle" fill="#dde3ea">34 Google Cloud Skill Badges</text>
 
       <rect x="0" y="80" width="244" height="30" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
       <text x="122" y="99.5" text-anchor="middle" fill="#dde3ea">Microsoft Student Ambassador</text>
     </g>
 
     <text x="24" y="242" fill="#5c6573" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">CORE // 03</text>
-    <text x="364" y="242" text-anchor="end" fill="#5c6573" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1">DATA · APPLIED AI</text>
+    <text x="364" y="242" text-anchor="end" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1">36 VERIFIED · credly ↗</text>
   </g>
 </svg>
