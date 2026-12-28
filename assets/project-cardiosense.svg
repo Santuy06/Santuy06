@@ -89,8 +89,8 @@
     <text x="522" y="133.5" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">PUBLIC</text>
 
     <!-- 2-line description -->
-    <text x="24" y="166" fill="#9aa4b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Offline-capable cardiovascular health monitor powered by</text>
-    <text x="24" y="187" fill="#9aa4b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Gemma 3n (Ollama) and local ML models.</text>
+    <text x="24" y="166" fill="#9aa4b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Offline-capable cardiovascular monitor prototype built with</text>
+    <text x="24" y="187" fill="#9aa4b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Streamlit, Scikit-learn, and Gemma 3n (Ollama).</text>
 
     <!-- Tag pills -->
     <g transform="translate(24, 214)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
@@ -98,13 +98,13 @@
       <text x="34" y="16.5" text-anchor="middle" fill="#dde3ea">Python</text>
 
       <rect x="76" y="0" width="84" height="26" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
-      <text x="118" y="16.5" text-anchor="middle" fill="#dde3ea">Gemma 3n</text>
+      <text x="118" y="16.5" text-anchor="middle" fill="#dde3ea">Streamlit</text>
 
-      <rect x="168" y="0" width="68" height="26" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
-      <text x="202" y="16.5" text-anchor="middle" fill="#dde3ea">Ollama</text>
+      <rect x="168" y="0" width="102" height="26" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
+      <text x="219" y="16.5" text-anchor="middle" fill="#dde3ea">Scikit-learn</text>
 
-      <rect x="244" y="0" width="82" height="26" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
-      <text x="285" y="16.5" text-anchor="middle" fill="#dde3ea">Local ML</text>
+      <rect x="278" y="0" width="68" height="26" rx="6" fill="#181c24" stroke="#2f3642" stroke-width="1" />
+      <text x="312" y="16.5" text-anchor="middle" fill="#dde3ea">Ollama</text>
 
       <text x="532" y="17" text-anchor="end" fill="#7a8494" font-size="11.5">github ↗</text>
     </g>

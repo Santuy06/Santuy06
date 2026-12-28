@@ -18,6 +18,9 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 OUTPUT_PATH = pathlib.Path(os.environ.get("ACTIVITY_SVG_PATH", "assets/recent-activity.svg"))
 MAX_ITEMS = 5
 PROFILE_REPO = f"{USERNAME}/{USERNAME}".lower()
+EXCLUDED_REPOS = {
+    "repositori-kuliah/ini-namanya-anu-",
+}
 
 BOT_COMMIT_PATTERNS = (
     "chore: update 3d contribution graph",
@@ -69,7 +72,7 @@ def format_event(event: dict) -> tuple[str, str, str, str] | None:
     created_raw = event.get("created_at", "")
     payload = event.get("payload") or {}
 
-    if not repo_name:
+    if not repo_name or repo_name.lower() in EXCLUDED_REPOS:
         return None
 
     date_str = created_raw[:10] if len(created_raw) >= 10 else "----------"
