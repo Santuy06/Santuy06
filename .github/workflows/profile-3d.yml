@@ -15,7 +15,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: update-profile-telemetry
     steps:
       - uses: actions/checkout@v5
 
@@ -28,11 +28,18 @@ jobs:
       - name: Apply Monochrome Noir Telemetry Theme
         run: python3 .github/scripts/theme_3d_svg.py
 
+      - name: Generate Recent Activity Log SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_recent_activity.py
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib/
-          if git commit -m "chore: update 3D contribution graph"; then
+          git add profile-3d-contrib/ assets/recent-activity.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update 3D contribution graph & recent activity [skip ci]"
             git push
           fi

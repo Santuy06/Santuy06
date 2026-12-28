@@ -42,5 +42,11 @@
 <br />
 
 <p align="center">
+  <img src="./assets/recent-activity.svg" alt="03 // Recent Activity Log — Latest public GitHub events for Santuy06" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
   <img src="./assets/footer.svg" alt="Open to data analytics projects, collaborations, and internships — Daud Achmad (Santuy06)" width="100%" />
 </p>
