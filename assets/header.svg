@@ -1,182 +1,358 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-labelledby="title desc">
-  <title id="title">Daud Achmad — GitHub Profile Banner</title>
-  <desc id="desc">Minimalist monochrome Firewatch-inspired layered mountain silhouette banner for Daud Achmad.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Daud Achmad — Informatics Undergraduate · Data Analytics &amp; Predictive Modeling</title>
+  <desc id="hero-desc">Cinematic monochrome noir Firewatch-inspired hero banner with layered mountain silhouettes, drifting mist, watchtower beam, and editorial telemetry typography.</desc>
 
   <defs>
-    <!-- Rounded frame clip so banner sits cleanly on both dark and light GitHub themes -->
-    <clipPath id="banner-clip">
-      <rect x="0" y="0" width="1200" height="260" rx="12" ry="12" />
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="360" rx="14" ry="14" />
     </clipPath>
 
+    <!-- Subtle blueprint dot-grid pattern -->
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#9aa4b2" opacity="0.14" />
+    </pattern>
+
+    <!-- Subtle film grain filter -->
+    <filter id="film-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise" />
+      <feComponentTransfer in="grayNoise">
+        <feFuncA type="linear" slope="0.045" />
+      </feComponentTransfer>
+    </filter>
+
     <!-- Noir sky gradient -->
-    <linearGradient id="sky-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#050505" />
-      <stop offset="45%" stop-color="#121212" />
-      <stop offset="100%" stop-color="#222222" />
+    <linearGradient id="sky-grad" x1="0%" y1="0%" x2="18%" y2="100%">
+      <stop offset="0%" stop-color="#090b0f" />
+      <stop offset="42%" stop-color="#11141c" />
+      <stop offset="78%" stop-color="#1d222c" />
+      <stop offset="100%" stop-color="#2c3340" />
     </linearGradient>
 
-    <!-- Soft ambient horizon glow -->
-    <radialGradient id="moon-glow" cx="76%" cy="34%" r="36%" fx="76%" fy="34%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
-      <stop offset="30%" stop-color="#cccccc" stop-opacity="0.10" />
-      <stop offset="65%" stop-color="#666666" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    <!-- Layered moon atmospheric halo -->
+    <radialGradient id="moon-halo-outer" cx="79%" cy="27%" r="34%">
+      <stop offset="0%" stop-color="#f0f3f6" stop-opacity="0.22" />
+      <stop offset="28%" stop-color="#cbd5e1" stop-opacity="0.10" />
+      <stop offset="62%" stop-color="#64748b" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Center horizon mist behind ridges -->
-    <radialGradient id="horizon-mist" cx="50%" cy="76%" r="55%">
-      <stop offset="0%" stop-color="#9e9e9e" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#383838" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    <radialGradient id="moon-halo-inner" cx="79%" cy="27%" r="10%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#e6edf3" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Ridge depth gradients (back to front) -->
+    <!-- Horizon atmospheric glow -->
+    <radialGradient id="horizon-glow" cx="62%" cy="76%" r="54%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.13" />
+      <stop offset="52%" stop-color="#475569" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Watchtower volumetric spotlight cone -->
+    <linearGradient id="beam-grad" x1="100%" y1="30%" x2="0%" y2="75%">
+      <stop offset="0%" stop-color="#f0f3f6" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#cbd5e1" stop-opacity="0.11" />
+      <stop offset="75%" stop-color="#9aa4b2" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#9aa4b2" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Left typography readability scrim -->
+    <linearGradient id="left-scrim" x1="0%" y1="50%" x2="62%" y2="50%">
+      <stop offset="0%" stop-color="#090b0f" stop-opacity="0.74" />
+      <stop offset="60%" stop-color="#0d1117" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Ridge depth gradients (aerial perspective, back to front) -->
     <linearGradient id="ridge-1" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3a3a3a" />
-      <stop offset="100%" stop-color="#262626" />
+      <stop offset="0%" stop-color="#363d4a" />
+      <stop offset="100%" stop-color="#252b35" />
     </linearGradient>
     <linearGradient id="ridge-2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#292929" />
-      <stop offset="100%" stop-color="#1a1a1a" />
+      <stop offset="0%" stop-color="#272d38" />
+      <stop offset="100%" stop-color="#1b1f27" />
     </linearGradient>
     <linearGradient id="ridge-3" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1c1c1c" />
-      <stop offset="100%" stop-color="#111111" />
+      <stop offset="0%" stop-color="#1c2029" />
+      <stop offset="100%" stop-color="#13161d" />
     </linearGradient>
     <linearGradient id="ridge-4" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111111" />
-      <stop offset="100%" stop-color="#080808" />
+      <stop offset="0%" stop-color="#13161d" />
+      <stop offset="100%" stop-color="#0c0e13" />
+    </linearGradient>
+    <linearGradient id="ridge-5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12" />
+      <stop offset="100%" stop-color="#06070a" />
     </linearGradient>
 
-    <!-- Subtle top sheen vignette for legibility -->
-    <linearGradient id="text-scrim" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#050505" stop-opacity="0.45" />
-      <stop offset="60%" stop-color="#050505" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    <!-- Drifting mist bands -->
+    <linearGradient id="mist-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0" />
+      <stop offset="28%" stop-color="#cbd5e1" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#e6edf3" stop-opacity="0.14" />
+      <stop offset="80%" stop-color="#cbd5e1" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0" />
     </linearGradient>
   </defs>
 
-  <g clip-path="url(#banner-clip)">
-    <!-- Background sky -->
-    <rect x="0" y="0" width="1200" height="260" fill="url(#sky-grad)" />
-    <rect x="0" y="0" width="1200" height="260" fill="url(#moon-glow)" />
-    <rect x="0" y="0" width="1200" height="260" fill="url(#horizon-mist)" />
+  <style>
+    .star-a { animation: twinkle 4.6s ease-in-out infinite; }
+    .star-b { animation: twinkle 6.2s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 5.4s ease-in-out 2.8s infinite; }
+    .mist-1 { animation: driftA 26s ease-in-out infinite alternate; }
+    .mist-2 { animation: driftB 34s ease-in-out infinite alternate; }
+    .beam-cone {
+      transform-origin: 951px 212px;
+      animation: beamSweep 11s ease-in-out infinite alternate;
+    }
+    .beacon { animation: pulseBeacon 3.6s ease-in-out infinite; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
 
-    <!-- Restrained starfield -->
-    <g fill="#ececec">
-      <circle cx="92" cy="36" r="0.9" opacity="0.45" />
-      <circle cx="174" cy="68" r="0.7" opacity="0.30" />
-      <circle cx="248" cy="28" r="1.0" opacity="0.50" />
-      <circle cx="332" cy="54" r="0.6" opacity="0.25" />
-      <circle cx="418" cy="30" r="0.8" opacity="0.35" />
-      <circle cx="520" cy="46" r="0.6" opacity="0.22" />
-      <circle cx="642" cy="26" r="0.9" opacity="0.40" />
-      <circle cx="712" cy="60" r="0.7" opacity="0.28" />
-      <circle cx="842" cy="34" r="0.8" opacity="0.32" />
-      <circle cx="988" cy="52" r="1.0" opacity="0.48" />
-      <circle cx="1064" cy="28" r="0.7" opacity="0.35" />
-      <circle cx="1136" cy="64" r="0.8" opacity="0.30" />
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes driftA {
+      0% { transform: translateX(-36px); }
+      100% { transform: translateX(48px); }
+    }
+    @keyframes driftB {
+      0% { transform: translateX(42px); }
+      100% { transform: translateX(-44px); }
+    }
+    @keyframes beamSweep {
+      0% { transform: rotate(-4deg); opacity: 0.65; }
+      50% { transform: rotate(2.5deg); opacity: 0.95; }
+      100% { transform: rotate(-1.5deg); opacity: 0.72; }
+    }
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .star-a, .star-b, .star-c, .mist-1, .mist-2, .beam-cone, .beacon, .cursor {
+        animation: none;
+      }
+      .beam-cone { opacity: 0.82; }
+      .cursor { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Sky base + dot-grid + atmospheric lighting -->
+    <rect x="0" y="0" width="1200" height="360" fill="url(#sky-grad)" />
+    <rect x="0" y="0" width="660" height="250" fill="url(#dot-grid)" opacity="0.55" />
+    <rect x="0" y="0" width="1200" height="360" fill="url(#moon-halo-outer)" />
+    <rect x="0" y="0" width="1200" height="360" fill="url(#moon-halo-inner)" />
+    <rect x="0" y="0" width="1200" height="360" fill="url(#horizon-glow)" />
+
+    <!-- Starfield -->
+    <g fill="#f0f3f6">
+      <circle class="star-a" cx="468" cy="46" r="1.0" opacity="0.55" />
+      <circle class="star-b" cx="534" cy="78" r="0.8" opacity="0.40" />
+      <circle class="star-c" cx="612" cy="38" r="1.1" opacity="0.65" />
+      <circle class="star-a" cx="684" cy="64" r="0.85" opacity="0.45" />
+      <circle class="star-b" cx="748" cy="34" r="1.0" opacity="0.55" />
+      <circle class="star-c" cx="816" cy="58" r="0.75" opacity="0.38" />
+      <circle class="star-a" cx="868" cy="40" r="1.15" opacity="0.60" />
+      <circle class="star-b" cx="1028" cy="50" r="0.95" opacity="0.52" />
+      <circle class="star-c" cx="1096" cy="36" r="1.1" opacity="0.64" />
+      <circle class="star-a" cx="1148" cy="82" r="0.85" opacity="0.42" />
+      <circle class="star-b" cx="1062" cy="112" r="0.7" opacity="0.32" />
+      <circle class="star-c" cx="786" cy="116" r="0.75" opacity="0.35" />
     </g>
 
-    <!-- Pale minimalist moon -->
-    <circle cx="912" cy="88" r="30" fill="#e5e5e5" opacity="0.10" />
-    <circle cx="912" cy="88" r="18" fill="#ececec" opacity="0.78" />
-    <circle cx="919" cy="84" r="15.5" fill="#171717" opacity="0.16" />
+    <!-- Full moon with layered atmospheric rings -->
+    <g>
+      <circle cx="948" cy="96" r="56" fill="#e6edf3" opacity="0.045" />
+      <circle cx="948" cy="96" r="34" fill="#e6edf3" opacity="0.09" />
+      <circle cx="948" cy="96" r="21" fill="#f0f3f6" opacity="0.88" />
+      <circle cx="942" cy="91" r="4.5" fill="#cbd5e1" opacity="0.28" />
+      <circle cx="955" cy="102" r="3.2" fill="#cbd5e1" opacity="0.22" />
+    </g>
 
-    <!-- Layer 1: Distant mountain range -->
+    <!-- Layer 1: Distant high mountain range -->
     <path
-      d="M0,168 L85,152 L165,160 L255,134 L340,148 L430,138 L525,156 L610,142 L705,126 L790,146 L875,130 L965,148 L1055,124 L1135,142 L1200,134 L1200,260 L0,260 Z"
+      d="M0,224 L95,204 L185,216 L285,186 L375,202 L475,182 L565,206 L665,178 L755,196 L845,164 L935,184 L1035,154 L1125,176 L1200,162 L1200,360 L0,360 Z"
       fill="url(#ridge-1)"
-      opacity="0.85"
+      opacity="0.92"
     />
 
-    <!-- Soft atmospheric haze band between distant ridges -->
-    <rect x="0" y="148" width="1200" height="38" fill="#d4d4d4" opacity="0.045" />
+    <!-- Drifting Mist Band 1 -->
+    <g class="mist-1">
+      <ellipse cx="760" cy="214" rx="440" ry="26" fill="url(#mist-grad)" />
+      <ellipse cx="320" cy="228" rx="340" ry="20" fill="url(#mist-grad)" opacity="0.7" />
+    </g>
 
-    <!-- Layer 2: Mid-far valley ridge -->
+    <!-- Layer 2: Mid-far ridge -->
     <path
-      d="M0,182 L110,162 L210,176 L310,158 L415,174 L510,164 L605,180 L695,160 L815,174 L920,152 L1035,172 L1140,156 L1200,166 L1200,260 L0,260 Z"
+      d="M0,248 L120,228 L235,244 L345,214 L465,236 L585,216 L695,238 L815,202 L925,222 L1045,196 L1145,214 L1200,204 L1200,360 L0,360 Z"
       fill="url(#ridge-2)"
     />
 
-    <!-- Layer 3: Mid-near sloping ridge -->
+    <!-- Volumetric watchtower spotlight cone (sweeps gently leftward across valley) -->
+    <g class="beam-cone">
+      <polygon points="951,212 420,148 395,274 951,219" fill="url(#beam-grad)" />
+    </g>
+
+    <!-- Layer 3: Mid ridge (supports watchtower on right peak) -->
     <path
-      d="M0,202 L95,186 L185,196 L285,178 L390,198 L495,190 L615,204 L735,184 L855,198 L970,180 L1085,194 L1200,176 L1200,260 L0,260 Z"
+      d="M0,276 L115,260 L240,274 L365,252 L495,272 L620,254 L750,270 L865,246 L948,236 L1018,248 L1115,264 L1200,250 L1200,360 L0,360 Z"
       fill="url(#ridge-3)"
     />
 
-    <!-- Subtle lookout tower silhouette on distant left ridge (Firewatch nod) -->
-    <g fill="#161616" opacity="0.92" transform="translate(279, 159)">
-      <rect x="4" y="8" width="2" height="12" />
-      <rect x="14" y="8" width="2" height="12" />
-      <line x1="5" y1="18" x2="15" y2="10" stroke="#161616" stroke-width="1" />
-      <line x1="15" y1="18" x2="5" y2="10" stroke="#161616" stroke-width="1" />
-      <rect x="2" y="2" width="16" height="6" />
-      <polygon points="0,2 10,-3 20,2" />
-      <!-- Tiny window light -->
-      <rect x="7" y="4" width="6" height="2" fill="#ececec" opacity="0.6" />
+    <!-- Firewatch-inspired Lookout Watchtower (focal silhouette on right ridge) -->
+    <g transform="translate(925, 178)">
+      <!-- Stilts & cross-bracing -->
+      <line x1="12" y1="38" x2="7" y2="70" stroke="#0d1016" stroke-width="2.6" />
+      <line x1="38" y1="38" x2="43" y2="70" stroke="#0d1016" stroke-width="2.6" />
+      <line x1="10" y1="45" x2="40" y2="62" stroke="#0d1016" stroke-width="1.4" />
+      <line x1="40" y1="45" x2="10" y2="62" stroke="#0d1016" stroke-width="1.4" />
+      <line x1="8" y1="58" x2="42" y2="58" stroke="#0d1016" stroke-width="1.4" />
+      <!-- Catwalk deck & railing -->
+      <rect x="2" y="34" width="46" height="4" fill="#0d1016" />
+      <line x1="3" y1="28" x2="47" y2="28" stroke="#151922" stroke-width="1.1" />
+      <line x1="4" y1="28" x2="4" y2="34" stroke="#151922" stroke-width="1.1" />
+      <line x1="46" y1="28" x2="46" y2="34" stroke="#151922" stroke-width="1.1" />
+      <!-- Cabin body -->
+      <rect x="10" y="18" width="30" height="16" fill="#0d1016" />
+      <!-- Glowing cabin windows -->
+      <rect class="beacon" x="14" y="22" width="9" height="6" rx="0.5" fill="#f0f3f6" opacity="0.85" />
+      <rect class="beacon" x="26" y="22" width="10" height="6" rx="0.5" fill="#e6edf3" opacity="0.72" />
+      <!-- Overhanging roof + antenna -->
+      <polygon points="3,18 25,8 47,18" fill="#0b0d12" />
+      <line x1="25" y1="0" x2="25" y2="9" stroke="#181d26" stroke-width="1.4" />
+      <circle class="beacon" cx="25" cy="0" r="1.6" fill="#f0f3f6" />
     </g>
 
-    <!-- Layer 4: Foreground dark terrain -->
+    <!-- Drifting Mist Band 2 -->
+    <g class="mist-2">
+      <ellipse cx="640" cy="278" rx="520" ry="22" fill="url(#mist-grad)" opacity="0.85" />
+    </g>
+
+    <!-- Layer 4: Near ridge -->
     <path
-      d="M0,214 L120,204 L245,222 L390,216 L540,232 L685,226 L840,214 L990,224 L1110,204 L1200,212 L1200,260 L0,260 Z"
+      d="M0,302 L145,286 L285,304 L430,292 L580,312 L725,296 L875,286 L1020,298 L1135,282 L1200,290 L1200,360 L0,360 Z"
       fill="url(#ridge-4)"
     />
 
-    <!-- Foreground pine silhouettes — Left flank -->
-    <g fill="#050505">
-      <polygon points="22,260 36,184 50,260" />
-      <polygon points="28,220 36,184 44,220" />
-      <polygon points="48,260 64,172 80,260" />
-      <polygon points="56,214 64,164 72,214" />
-      <polygon points="78,260 92,194 106,260" />
-      <polygon points="102,260 118,186 134,260" />
-      <polygon points="130,260 142,202 154,260" />
-      <polygon points="154,260 166,214 178,260" />
+    <!-- Layer 5: Foreground dark ridge + dense conifer silhouettes -->
+    <path
+      d="M0,326 L160,316 L340,334 L520,330 L710,338 L890,322 L1065,314 L1200,322 L1200,360 L0,360 Z"
+      fill="url(#ridge-5)"
+    />
+
+    <!-- Conifer forest silhouettes (Right foreground framing watchtower) -->
+    <g fill="#080a0e">
+      <polygon points="828,360 842,292 856,360" />
+      <polygon points="852,360 868,274 884,360" />
+      <polygon points="860,312 868,264 876,312" />
+      <polygon points="884,360 898,296 912,360" />
+      <polygon points="996,360 1012,282 1028,360" />
+      <polygon points="1024,360 1042,262 1060,360" />
+      <polygon points="1032,304 1042,250 1052,304" />
+      <polygon points="1058,360 1076,278 1094,360" />
+      <polygon points="1090,360 1110,254 1130,360" />
+      <polygon points="1100,298 1110,242 1120,298" />
+      <polygon points="1128,360 1148,270 1168,360" />
+      <polygon points="1160,360 1180,260 1200,360" />
     </g>
 
-    <!-- Foreground pine silhouettes — Right flank -->
-    <g fill="#050505">
-      <polygon points="1018,260 1030,212 1042,260" />
-      <polygon points="1044,260 1058,194 1072,260" />
-      <polygon points="1070,260 1086,180 1102,260" />
-      <polygon points="1078,218 1086,170 1094,218" />
-      <polygon points="1104,260 1122,188 1140,260" />
-      <polygon points="1136,260 1152,174 1168,260" />
-      <polygon points="1144,216 1152,162 1160,216" />
-      <polygon points="1166,260 1182,192 1198,260" />
+    <!-- Subtle pine tips on bottom-left edge -->
+    <g fill="#080a0e">
+      <polygon points="0,360 16,296 34,360" />
+      <polygon points="26,360 44,308 62,360" />
+      <polygon points="56,360 70,322 84,360" />
+      <polygon points="118,360 130,326 142,360" />
     </g>
 
-    <!-- Soft top gradient scrim for clean typography -->
-    <rect x="0" y="0" width="1200" height="175" fill="url(#text-scrim)" />
+    <!-- Left typography readability scrim -->
+    <rect x="0" y="0" width="760" height="360" fill="url(#left-scrim)" />
 
-    <!-- Subtle typography block -->
-    <g text-anchor="middle">
+    <!-- Editorial Left-Aligned Typography Block -->
+    <g transform="translate(56, 0)">
+      <!-- Telemetry eyebrow -->
+      <circle class="beacon" cx="5" cy="70" r="3.2" fill="#e6edf3" />
       <text
-        x="600"
-        y="94"
-        fill="#f0f0f0"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="40"
-        font-weight="600"
-        letter-spacing="10"
+        x="18"
+        y="74"
+        fill="#7a8494"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="12"
+        letter-spacing="1.6"
+      >SYS // PROFILE · SURABAYA, ID · 07°15'S 112°45'E</text>
+
+      <!-- Display Name -->
+      <text
+        x="0"
+        y="148"
+        fill="#f0f3f6"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="56"
+        font-weight="700"
+        letter-spacing="5.5"
       >DAUD ACHMAD</text>
 
-      <!-- Minimal hairline divider -->
-      <line x1="564" y1="112" x2="636" y2="112" stroke="#525252" stroke-width="1" />
+      <!-- Accent rule with endpoint node -->
+      <line x1="2" y1="170" x2="184" y2="170" stroke="#5c6573" stroke-width="1.2" />
+      <circle cx="188" cy="170" r="2.6" fill="#e6edf3" />
+      <line x1="196" y1="170" x2="260" y2="170" stroke="#272b33" stroke-width="1" />
 
+      <!-- Subtitle -->
       <text
-        x="600"
-        y="136"
-        fill="#a3a3a3"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
-        font-size="13"
+        x="0"
+        y="206"
+        fill="#c2cad6"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="18.5"
         font-weight="400"
-        letter-spacing="0.8"
-      >Informatics Undergraduate · Data Analytics &amp; Predictive Modeling · Surabaya</text>
+        letter-spacing="0.4"
+      >Informatics Undergraduate · Telkom University Surabaya</text>
+
+      <!-- Focus terminal line with blinking cursor -->
+      <g transform="translate(0, 232)">
+        <rect x="0" y="0" width="448" height="34" rx="6" fill="#111318" fill-opacity="0.82" stroke="#272b33" stroke-width="1" />
+        <text
+          x="14"
+          y="21.5"
+          fill="#e6edf3"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="13.5"
+          letter-spacing="0.4"
+        ><tspan fill="#7a8494">&gt; </tspan>Data Analytics · Predictive Modeling · Applied ML</text>
+        <rect class="cursor" x="428" y="10" width="8" height="14" rx="1" fill="#e6edf3" />
+      </g>
     </g>
 
-    <!-- Crisp subtle border -->
-    <rect x="0.5" y="0.5" width="1199" height="259" rx="12" ry="12" fill="none" stroke="#242424" stroke-width="1" />
+    <!-- Subtle top-right telemetry tag -->
+    <text
+      x="1148"
+      y="42"
+      text-anchor="end"
+      fill="#5c6573"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="11"
+      letter-spacing="1.4"
+    >NOIR // TELEMETRY v2</text>
+
+    <!-- Film grain overlay -->
+    <rect x="0" y="0" width="1200" height="360" filter="url(#film-grain)" opacity="0.9" />
+
+    <!-- Outer hairline border -->
+    <rect x="0.5" y="0.5" width="1199" height="359" rx="14" ry="14" fill="none" stroke="#272b33" stroke-width="1" />
+
+    <!-- Precision corner crosshair ticks -->
+    <g stroke="#5c6573" stroke-width="1.2" fill="none" opacity="0.8">
+      <path d="M16,28 L16,16 L28,16" />
+      <path d="M1172,16 L1184,16 L1184,28" />
+      <path d="M16,332 L16,344 L28,344" />
+      <path d="M1172,344 L1184,344 L1184,332" />
+    </g>
   </g>
 </svg>

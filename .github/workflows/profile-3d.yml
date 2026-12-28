@@ -25,6 +25,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: "profile-3d-settings.json"
 
+      - name: Apply Monochrome Noir Telemetry Theme
+        run: python3 .github/scripts/theme_3d_svg.py
+
       - name: Commit & Push
         run: |
           git config user.name github-actions

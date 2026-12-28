@@ -1,42 +1,46 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Daud Achmad — Informatics Undergraduate · Data Analytics & Predictive Modeling · Surabaya" width="100%" />
+  <img src="./assets/header.svg" alt="Daud Achmad — Informatics Undergraduate · Data Analytics, Predictive Modeling & Applied ML · Surabaya" width="100%" />
 </p>
 
-I'm an Informatics undergraduate at **Telkom University Surabaya** focusing on **Data Analytics**, **Predictive Analytics**, forecasting, and applied Machine Learning. I enjoy turning messy data into clear, reproducible models and practical systems that hold up under evaluation.
+<p align="center">
+  Informatics undergraduate at <strong>Telkom University Surabaya</strong> focusing on <strong>Data Analytics</strong>, <strong>Predictive Analytics</strong>, forecasting, and applied Machine Learning.<br />
+  Turning messy data into clear, reproducible models and practical systems that hold up under evaluation.
+</p>
 
----
-
-### Contribution Activity
+<br />
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-mono-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-mono-light.svg" />
-    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-mono-dark.svg" width="100%" />
+    <img alt="365-Day 3D Isometric Contribution Telemetry Graph for Santuy06" src="./profile-3d-contrib/profile-mono-dark.svg" width="100%" />
   </picture>
 </p>
 
----
-
-### Focus & Stack
-
-| Area | Details |
-| :--- | :--- |
-| **Data & Analytics** | Python, SQL, Excel, Scikit-learn, Forecasting & Model Evaluation |
-| **Cloud & AI** | Microsoft Certified Azure AI Fundamentals (AI-900), Google Cloud Innovator & Skills Boost, NVIDIA Developer Program, Microsoft Student Ambassador |
-| **Web & Tooling** | Git, HTML/CSS, TypeScript, Jupyter Notebook, Ollama |
-
----
-
-### Featured Projects
-
-- **[`cardiosense-gemma3n`](https://github.com/Santuy06/cardiosense-gemma3n)** — Offline-capable cardiovascular health monitor powered by Gemma 3n (Ollama) and local ML models.
-- **[`webporto`](https://github.com/Santuy06/webporto)** ([Live](https://webporto-daud.vercel.app)) — Personal portfolio with a monochrome Firewatch-inspired SVG parallax design.
-- **Food Delivery Time Prediction** — Comparative evaluation of Decision Tree and Linear Regression models using 5-Fold Cross Validation and ablation study (`S0–S5b`).
-- **Web-Based POS & Kitchen Display System** — Community service project (*Informatika untuk Masyarakat 2026*) implemented for Rumah Makan Rawon Gusti.
-
----
+<br />
 
 <p align="center">
-  <sub>Open to data analytics projects, learning collaborations, and internship opportunities.</sub>
+  <img src="./assets/stack-bento.svg" alt="01 // Focus and Capabilities — Data & Analytics, Cloud & AI, Web & Tooling" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/section-projects.svg" alt="02 // Selected Work — 4 Projects" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Santuy06/cardiosense-gemma3n"><img src="./assets/project-cardiosense.svg" alt="cardiosense-gemma3n — Offline-capable cardiovascular health monitor powered by Gemma 3n (Ollama) and local ML models" width="49%" /></a>
+  <a href="https://webporto-daud.vercel.app"><img src="./assets/project-webporto.svg" alt="webporto — Personal portfolio with a monochrome Firewatch-inspired SVG parallax aesthetic (Live)" width="49%" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/project-delivery.svg" alt="Food Delivery Time Prediction — Comparative Decision Tree vs. Linear Regression study with 5-Fold CV and ablation S0 to S5b" width="49%" />
+  <img src="./assets/project-pos.svg" alt="Web-Based POS & Kitchen Display — Community service system (Informatika untuk Masyarakat 2026) implemented for Rumah Makan Rawon Gusti" width="49%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Open to data analytics projects, collaborations, and internships — Daud Achmad (Santuy06)" width="100%" />
 </p>
