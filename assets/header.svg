@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Daud Achmad — GitHub Profile Banner</title>
+  <desc id="desc">Minimalist monochrome Firewatch-inspired layered mountain silhouette banner for Daud Achmad.</desc>
+
+  <defs>
+    <!-- Rounded frame clip so banner sits cleanly on both dark and light GitHub themes -->
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="1200" height="260" rx="12" ry="12" />
+    </clipPath>
+
+    <!-- Noir sky gradient -->
+    <linearGradient id="sky-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050505" />
+      <stop offset="45%" stop-color="#121212" />
+      <stop offset="100%" stop-color="#222222" />
+    </linearGradient>
+
+    <!-- Soft ambient horizon glow -->
+    <radialGradient id="moon-glow" cx="76%" cy="34%" r="36%" fx="76%" fy="34%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="30%" stop-color="#cccccc" stop-opacity="0.10" />
+      <stop offset="65%" stop-color="#666666" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Center horizon mist behind ridges -->
+    <radialGradient id="horizon-mist" cx="50%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#9e9e9e" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#383838" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Ridge depth gradients (back to front) -->
+    <linearGradient id="ridge-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a3a3a" />
+      <stop offset="100%" stop-color="#262626" />
+    </linearGradient>
+    <linearGradient id="ridge-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#292929" />
+      <stop offset="100%" stop-color="#1a1a1a" />
+    </linearGradient>
+    <linearGradient id="ridge-3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1c1c" />
+      <stop offset="100%" stop-color="#111111" />
+    </linearGradient>
+    <linearGradient id="ridge-4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#080808" />
+    </linearGradient>
+
+    <!-- Subtle top sheen vignette for legibility -->
+    <linearGradient id="text-scrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050505" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#050505" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Background sky -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#sky-grad)" />
+    <rect x="0" y="0" width="1200" height="260" fill="url(#moon-glow)" />
+    <rect x="0" y="0" width="1200" height="260" fill="url(#horizon-mist)" />
+
+    <!-- Restrained starfield -->
+    <g fill="#ececec">
+      <circle cx="92" cy="36" r="0.9" opacity="0.45" />
+      <circle cx="174" cy="68" r="0.7" opacity="0.30" />
+      <circle cx="248" cy="28" r="1.0" opacity="0.50" />
+      <circle cx="332" cy="54" r="0.6" opacity="0.25" />
+      <circle cx="418" cy="30" r="0.8" opacity="0.35" />
+      <circle cx="520" cy="46" r="0.6" opacity="0.22" />
+      <circle cx="642" cy="26" r="0.9" opacity="0.40" />
+      <circle cx="712" cy="60" r="0.7" opacity="0.28" />
+      <circle cx="842" cy="34" r="0.8" opacity="0.32" />
+      <circle cx="988" cy="52" r="1.0" opacity="0.48" />
+      <circle cx="1064" cy="28" r="0.7" opacity="0.35" />
+      <circle cx="1136" cy="64" r="0.8" opacity="0.30" />
+    </g>
+
+    <!-- Pale minimalist moon -->
+    <circle cx="912" cy="88" r="30" fill="#e5e5e5" opacity="0.10" />
+    <circle cx="912" cy="88" r="18" fill="#ececec" opacity="0.78" />
+    <circle cx="919" cy="84" r="15.5" fill="#171717" opacity="0.16" />
+
+    <!-- Layer 1: Distant mountain range -->
+    <path
+      d="M0,168 L85,152 L165,160 L255,134 L340,148 L430,138 L525,156 L610,142 L705,126 L790,146 L875,130 L965,148 L1055,124 L1135,142 L1200,134 L1200,260 L0,260 Z"
+      fill="url(#ridge-1)"
+      opacity="0.85"
+    />
+
+    <!-- Soft atmospheric haze band between distant ridges -->
+    <rect x="0" y="148" width="1200" height="38" fill="#d4d4d4" opacity="0.045" />
+
+    <!-- Layer 2: Mid-far valley ridge -->
+    <path
+      d="M0,182 L110,162 L210,176 L310,158 L415,174 L510,164 L605,180 L695,160 L815,174 L920,152 L1035,172 L1140,156 L1200,166 L1200,260 L0,260 Z"
+      fill="url(#ridge-2)"
+    />
+
+    <!-- Layer 3: Mid-near sloping ridge -->
+    <path
+      d="M0,202 L95,186 L185,196 L285,178 L390,198 L495,190 L615,204 L735,184 L855,198 L970,180 L1085,194 L1200,176 L1200,260 L0,260 Z"
+      fill="url(#ridge-3)"
+    />
+
+    <!-- Subtle lookout tower silhouette on distant left ridge (Firewatch nod) -->
+    <g fill="#161616" opacity="0.92" transform="translate(279, 159)">
+      <rect x="4" y="8" width="2" height="12" />
+      <rect x="14" y="8" width="2" height="12" />
+      <line x1="5" y1="18" x2="15" y2="10" stroke="#161616" stroke-width="1" />
+      <line x1="15" y1="18" x2="5" y2="10" stroke="#161616" stroke-width="1" />
+      <rect x="2" y="2" width="16" height="6" />
+      <polygon points="0,2 10,-3 20,2" />
+      <!-- Tiny window light -->
+      <rect x="7" y="4" width="6" height="2" fill="#ececec" opacity="0.6" />
+    </g>
+
+    <!-- Layer 4: Foreground dark terrain -->
+    <path
+      d="M0,214 L120,204 L245,222 L390,216 L540,232 L685,226 L840,214 L990,224 L1110,204 L1200,212 L1200,260 L0,260 Z"
+      fill="url(#ridge-4)"
+    />
+
+    <!-- Foreground pine silhouettes — Left flank -->
+    <g fill="#050505">
+      <polygon points="22,260 36,184 50,260" />
+      <polygon points="28,220 36,184 44,220" />
+      <polygon points="48,260 64,172 80,260" />
+      <polygon points="56,214 64,164 72,214" />
+      <polygon points="78,260 92,194 106,260" />
+      <polygon points="102,260 118,186 134,260" />
+      <polygon points="130,260 142,202 154,260" />
+      <polygon points="154,260 166,214 178,260" />
+    </g>
+
+    <!-- Foreground pine silhouettes — Right flank -->
+    <g fill="#050505">
+      <polygon points="1018,260 1030,212 1042,260" />
+      <polygon points="1044,260 1058,194 1072,260" />
+      <polygon points="1070,260 1086,180 1102,260" />
+      <polygon points="1078,218 1086,170 1094,218" />
+      <polygon points="1104,260 1122,188 1140,260" />
+      <polygon points="1136,260 1152,174 1168,260" />
+      <polygon points="1144,216 1152,162 1160,216" />
+      <polygon points="1166,260 1182,192 1198,260" />
+    </g>
+
+    <!-- Soft top gradient scrim for clean typography -->
+    <rect x="0" y="0" width="1200" height="175" fill="url(#text-scrim)" />
+
+    <!-- Subtle typography block -->
+    <g text-anchor="middle">
+      <text
+        x="600"
+        y="94"
+        fill="#f0f0f0"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="40"
+        font-weight="600"
+        letter-spacing="10"
+      >DAUD ACHMAD</text>
+
+      <!-- Minimal hairline divider -->
+      <line x1="564" y1="112" x2="636" y2="112" stroke="#525252" stroke-width="1" />
+
+      <text
+        x="600"
+        y="136"
+        fill="#a3a3a3"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
+        font-size="13"
+        font-weight="400"
+        letter-spacing="0.8"
+      >Informatics Undergraduate · Data Analytics &amp; Predictive Modeling · Surabaya</text>
+    </g>
+
+    <!-- Crisp subtle border -->
+    <rect x="0.5" y="0.5" width="1199" height="259" rx="12" ry="12" fill="none" stroke="#242424" stroke-width="1" />
+  </g>
+</svg>
