@@ -1,10 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Daud Achmad — Informatics Undergraduate · AI-Assisted Building, Prompt Iteration & Practical Systems · Surabaya" width="100%" />
-</p>
-
-<p align="center">
-  Informatics undergraduate at <strong>Telkom University Surabaya</strong> building practical web apps, prototypes, and tools through AI-assisted workflows.<br />
-  Focused on problem framing, structured prompting, and turning rough ideas into working systems while exploring data and applied tech.
+  <img src="./assets/header.svg" alt="Daud Achmad — Informatics undergraduate at Telkom University Surabaya building practical web apps, prototypes, and tools through AI-assisted workflows. Focused on problem framing, structured prompting, and turning rough ideas into working systems while exploring data and applied tech." width="100%" />
 </p>
 
 <br />
